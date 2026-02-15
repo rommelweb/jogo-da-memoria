@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <defs>
+    <linearGradient id="enchanted-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe0f4" />
+      <stop offset="100%" stop-color="#ff8dc8" />
+    </linearGradient>
+    <linearGradient id="enchanted-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7c9" />
+      <stop offset="100%" stop-color="#ffd36a" />
+    </linearGradient>
+    <radialGradient id="enchanted-glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#fffefa" />
+      <stop offset="100%" stop-color="#fffefa00" />
+    </radialGradient>
+  </defs>
+
+  <rect x="12" y="12" width="456" height="616" rx="44" fill="url(#enchanted-bg)" />
+  <rect x="22" y="22" width="436" height="596" rx="38" fill="none" stroke="url(#enchanted-frame)" stroke-width="8" />
+  <rect x="36" y="36" width="408" height="568" rx="32" fill="none" stroke="#ffffffb8" stroke-width="5" />
+
+  <path d="M92 154 C172 120, 308 120, 388 154 C328 118, 152 118, 92 154 Z" fill="#ffffff99" />
+  <path d="M88 514 C150 458, 330 458, 392 514 L374 540 C320 492, 160 492, 106 540 Z" fill="#ffeac5c0" />
+  <path d="M134 95 L146 123 L176 125 L153 143 L161 171 L134 154 L107 171 L115 143 L92 125 L122 123 Z" fill="#fff4acb0" />
+  <path d="M344 105 L353 126 L376 128 L358 142 L364 164 L344 151 L324 164 L330 142 L312 128 L335 126 Z" fill="#fff4ac96" />
+  <ellipse cx="240" cy="316" rx="184" ry="204" fill="url(#enchanted-glow)" />
+
+  <g class="icon-group" transform="translate(114.00 194.00) scale(7.00000)">
+<path fill="#DD2E44" d="M35.885 11.833c0-5.45-4.418-9.868-9.867-9.868-3.308 0-6.227 1.633-8.018 4.129-1.791-2.496-4.71-4.129-8.017-4.129-5.45 0-9.868 4.417-9.868 9.868 0 .772.098 1.52.266 2.241C1.751 22.587 11.216 31.568 18 34.034c6.783-2.466 16.249-11.447 17.617-19.959.17-.721.268-1.469.268-2.242z"/><path fill="#FDCB58" d="M34.347 23.894l-3.824-1.416-1.416-3.824c-.145-.394-.52-.654-.938-.654-.418 0-.793.26-.938.653l-1.416 3.824-3.824 1.416c-.393.144-.653.519-.653.938 0 .418.261.793.653.938l3.824 1.416 1.416 3.824c.145.393.52.653.938.653.418 0 .793-.261.938-.653l1.416-3.824 3.824-1.416c.392-.145.653-.52.653-.938 0-.418-.261-.793-.653-.937zm-23-16.001l-2.365-.875-.875-2.365C7.961 4.26 7.587 4 7.169 4c-.419 0-.793.26-.938.653l-.876 2.365-2.364.875c-.393.146-.653.52-.653.938 0 .418.26.792.653.938l2.365.875.875 2.365c.146.393.52.653.938.653.418 0 .792-.26.938-.653l.875-2.365 2.365-.875c.393-.146.653-.519.653-.938 0-.418-.26-.792-.653-.938z"/>
+</g>
+</svg>

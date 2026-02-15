@@ -1,0 +1,7 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 640'>
+  <rect x='14' y='14' width='452' height='612' rx='42' fill='#ffe5f3'/>
+  <rect x='26' y='26' width='428' height='588' rx='36' fill='none' stroke='rgba(255,255,255,0.86)' stroke-width='7'/>
+  <circle cx='240' cy='290' r='120' fill='#ffffff' opacity='0.95'/>
+  <text x='240' y='320' text-anchor='middle' font-size='120' font-family='Nunito, Arial' font-weight='800' fill='#d55098'>?</text>
+  <text x='240' y='540' text-anchor='middle' font-size='28' font-family='Poppins, Arial' font-weight='700' fill='rgba(84,40,67,0.85)'>Carta premium</text>
+</svg>

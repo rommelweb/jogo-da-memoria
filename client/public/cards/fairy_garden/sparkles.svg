@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <defs>
+    <linearGradient id="fairy-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e1ffe9" />
+      <stop offset="100%" stop-color="#ffb6e9" />
+    </linearGradient>
+    <linearGradient id="fairy-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9b8" />
+      <stop offset="100%" stop-color="#ffd36a" />
+    </linearGradient>
+    <radialGradient id="fairy-glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ffffff00" />
+    </radialGradient>
+  </defs>
+
+  <rect x="12" y="12" width="456" height="616" rx="44" fill="url(#fairy-bg)" />
+  <rect x="22" y="22" width="436" height="596" rx="38" fill="none" stroke="url(#fairy-frame)" stroke-width="8" />
+  <rect x="36" y="36" width="408" height="568" rx="32" fill="none" stroke="#ffffffc9" stroke-width="5" />
+
+  <path d="M84 522 C134 462, 346 462, 396 522 L378 546 C332 494, 148 494, 102 546 Z" fill="#dbffd9bb" />
+  <path d="M80 178 C128 132, 352 132, 400 178 C348 146, 132 146, 80 178 Z" fill="#ffffff8f" />
+  <circle cx="118" cy="128" r="8" fill="#fff7ba" />
+  <circle cx="148" cy="108" r="5" fill="#fff7ba" />
+  <circle cx="368" cy="122" r="7" fill="#fff7ba" />
+  <circle cx="338" cy="104" r="4" fill="#fff7ba" />
+  <ellipse cx="240" cy="318" rx="184" ry="204" fill="url(#fairy-glow)" />
+
+  <g class="icon-group" transform="translate(114.00 194.00) scale(7.00000)">
+<path fill="#FFAC33" d="M34.347 16.893l-8.899-3.294-3.323-10.891c-.128-.42-.517-.708-.956-.708-.439 0-.828.288-.956.708l-3.322 10.891-8.9 3.294c-.393.146-.653.519-.653.938 0 .418.26.793.653.938l8.895 3.293 3.324 11.223c.126.424.516.715.959.715.442 0 .833-.291.959-.716l3.324-11.223 8.896-3.293c.391-.144.652-.518.652-.937 0-.418-.261-.792-.653-.938z"/><path fill="#FFCC4D" d="M14.347 27.894l-2.314-.856-.9-3.3c-.118-.436-.513-.738-.964-.738-.451 0-.846.302-.965.737l-.9 3.3-2.313.856c-.393.145-.653.52-.653.938 0 .418.26.793.653.938l2.301.853.907 3.622c.112.444.511.756.97.756.459 0 .858-.312.97-.757l.907-3.622 2.301-.853c.393-.144.653-.519.653-.937 0-.418-.26-.793-.653-.937zM10.009 6.231l-2.364-.875-.876-2.365c-.145-.393-.519-.653-.938-.653-.418 0-.792.26-.938.653l-.875 2.365-2.365.875c-.393.146-.653.52-.653.938 0 .418.26.793.653.938l2.365.875.875 2.365c.146.393.52.653.938.653.418 0 .792-.26.938-.653l.875-2.365 2.365-.875c.393-.146.653-.52.653-.938 0-.418-.26-.792-.653-.938z"/>
+</g>
+</svg>

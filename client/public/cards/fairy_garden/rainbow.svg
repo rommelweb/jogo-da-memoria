@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <defs>
+    <linearGradient id="fairy-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e1ffe9" />
+      <stop offset="100%" stop-color="#ffb6e9" />
+    </linearGradient>
+    <linearGradient id="fairy-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9b8" />
+      <stop offset="100%" stop-color="#ffd36a" />
+    </linearGradient>
+    <radialGradient id="fairy-glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ffffff00" />
+    </radialGradient>
+  </defs>
+
+  <rect x="12" y="12" width="456" height="616" rx="44" fill="url(#fairy-bg)" />
+  <rect x="22" y="22" width="436" height="596" rx="38" fill="none" stroke="url(#fairy-frame)" stroke-width="8" />
+  <rect x="36" y="36" width="408" height="568" rx="32" fill="none" stroke="#ffffffc9" stroke-width="5" />
+
+  <path d="M84 522 C134 462, 346 462, 396 522 L378 546 C332 494, 148 494, 102 546 Z" fill="#dbffd9bb" />
+  <path d="M80 178 C128 132, 352 132, 400 178 C348 146, 132 146, 80 178 Z" fill="#ffffff8f" />
+  <circle cx="118" cy="128" r="8" fill="#fff7ba" />
+  <circle cx="148" cy="108" r="5" fill="#fff7ba" />
+  <circle cx="368" cy="122" r="7" fill="#fff7ba" />
+  <circle cx="338" cy="104" r="4" fill="#fff7ba" />
+  <ellipse cx="240" cy="318" rx="184" ry="204" fill="url(#fairy-glow)" />
+
+  <g class="icon-group" transform="translate(114.00 194.00) scale(7.00000)">
+<path fill="#8767AC" d="M36 1C16.118 1 1 16.118 1 36h17.042c0-9.917 8.042-17.958 17.958-17.958V1z"/><path fill="#EB2027" d="M0 35.999h3.042c0-18.189 14.734-32.935 32.917-32.957V0C16.095.023 0 16.131 0 35.999z"/><path fill="#F19020" d="M3.083 36h3C6.083 19.468 19.473 6.065 36 6.043v-3C17.817 3.065 3.083 17.811 3.083 36z"/><path fill="#FFCB4C" d="M6.083 36h3C9.083 21.125 21.13 9.065 36 9.043v-3C19.473 6.065 6.083 19.468 6.083 36z"/><path fill="#5C903F" d="M9.083 36h3c0-13.217 10.705-23.935 23.917-23.957v-3C21.13 9.065 9.083 21.125 9.083 36z"/><path fill="#226798" d="M12.083 36h3c0-11.56 9.362-20.934 20.917-20.956v-3.001C22.788 12.065 12.083 22.783 12.083 36z"/>
+</g>
+</svg>

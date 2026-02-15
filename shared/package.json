@@ -1,0 +1,20 @@
+{
+  "name": "@memoria/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/protocol.js",
+  "types": "dist/protocol.d.ts",
+  "exports": {
+    ".": "./dist/protocol.js",
+    "./protocol": "./dist/protocol.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  }
+}

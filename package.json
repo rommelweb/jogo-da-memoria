@@ -1,0 +1,24 @@
+{
+  "name": "memoria-infantil",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "cards:seed:temp": "tsx tools/cards/seed-temp-icons.ts",
+    "cards:build": "tsx tools/cards/build-svg-faces.ts --source=temp",
+    "cards:build:temp": "tsx tools/cards/build-svg-faces.ts --source=temp",
+    "cards:build:licensed": "tsx tools/cards/build-svg-faces.ts --source=licensed",
+    "cards:validate": "tsx tools/cards/validate-svg-faces.ts",
+    "dev": "npm run build -w shared && concurrently -k -n server,client -c cyan,magenta \"npm:dev -w server\" \"npm:dev -w client\"",
+    "build": "npm run cards:validate && npm run build -w shared && npm run build -w server && npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run build -w shared && npm run test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

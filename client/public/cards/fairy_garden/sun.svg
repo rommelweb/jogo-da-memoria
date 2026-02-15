@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <defs>
+    <linearGradient id="fairy-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e1ffe9" />
+      <stop offset="100%" stop-color="#ffb6e9" />
+    </linearGradient>
+    <linearGradient id="fairy-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9b8" />
+      <stop offset="100%" stop-color="#ffd36a" />
+    </linearGradient>
+    <radialGradient id="fairy-glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ffffff00" />
+    </radialGradient>
+  </defs>
+
+  <rect x="12" y="12" width="456" height="616" rx="44" fill="url(#fairy-bg)" />
+  <rect x="22" y="22" width="436" height="596" rx="38" fill="none" stroke="url(#fairy-frame)" stroke-width="8" />
+  <rect x="36" y="36" width="408" height="568" rx="32" fill="none" stroke="#ffffffc9" stroke-width="5" />
+
+  <path d="M84 522 C134 462, 346 462, 396 522 L378 546 C332 494, 148 494, 102 546 Z" fill="#dbffd9bb" />
+  <path d="M80 178 C128 132, 352 132, 400 178 C348 146, 132 146, 80 178 Z" fill="#ffffff8f" />
+  <circle cx="118" cy="128" r="8" fill="#fff7ba" />
+  <circle cx="148" cy="108" r="5" fill="#fff7ba" />
+  <circle cx="368" cy="122" r="7" fill="#fff7ba" />
+  <circle cx="338" cy="104" r="4" fill="#fff7ba" />
+  <ellipse cx="240" cy="318" rx="184" ry="204" fill="url(#fairy-glow)" />
+
+  <g class="icon-group" transform="translate(114.00 194.00) scale(7.00000)">
+<path fill="#FFAC33" d="M16 2s0-2 2-2 2 2 2 2v2s0 2-2 2-2-2-2-2V2zm18 14s2 0 2 2-2 2-2 2h-2s-2 0-2-2 2-2 2-2h2zM4 16s2 0 2 2-2 2-2 2H2s-2 0-2-2 2-2 2-2h2zm5.121-8.707s1.414 1.414 0 2.828-2.828 0-2.828 0L4.878 8.708s-1.414-1.414 0-2.829c1.415-1.414 2.829 0 2.829 0l1.414 1.414zm21 21s1.414 1.414 0 2.828-2.828 0-2.828 0l-1.414-1.414s-1.414-1.414 0-2.828 2.828 0 2.828 0l1.414 1.414zm-.413-18.172s-1.414 1.414-2.828 0 0-2.828 0-2.828l1.414-1.414s1.414-1.414 2.828 0 0 2.828 0 2.828l-1.414 1.414zm-21 21s-1.414 1.414-2.828 0 0-2.828 0-2.828l1.414-1.414s1.414-1.414 2.828 0 0 2.828 0 2.828l-1.414 1.414zM16 32s0-2 2-2 2 2 2 2v2s0 2-2 2-2-2-2-2v-2z"/><circle fill="#FFAC33" cx="18" cy="18" r="10"/>
+</g>
+</svg>
