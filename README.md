@@ -96,6 +96,9 @@ npm run cards:build:temp
 npm run cards:validate
 ```
 
+`cards:validate` agora tambem falha se detectar artes SVG duplicadas (mesmo hash) dentro do mesmo baralho,
+tanto no output final (`client/public/cards`) quanto nas fontes de icones (`icons-temp` e, quando houver SVGs, `icons-licensed`).
+
 Para quando o pack final estiver pronto:
 
 ```bash
